@@ -1,9 +1,9 @@
 # Check Point 4  - Disruptive Architectures  
 Semestre 2
 
-NOME:
+NOME: Amanda Mesquita Cirino da Silva
 
-RM: 
+RM: 559177
 
 
 
@@ -25,8 +25,7 @@ COMO SALVAR O ARQUIVO PARA ENVIAR:
 O que são dispositivos IoT? Explique o conceito básico que deu origem à esta sigla, e fale sobre a relevância no que concerne às questões de energia e memória destes dispositivos.
 
 RESPOSTA:
-
-
+Dispositivos IoT são aparelhos conectados à internet,sensores, câmeras e outros objetos do dia a dia. Eles foram pensados para serem pequenos e eficientes, por isso usam pouca memória e consomem pouca energia, já que muitos funcionam com bateria e precisam durar bastante tempo.
 
 
 
@@ -35,8 +34,7 @@ RESPOSTA:
 Qual a diferença básica entre microcontroladores e microprocessadores? Fale sobre a arquitetura básica, memória, entradas e saídas. O Arduino, que usamos em nossas aulas, está em qual categoria? 
 
 RESPOSTA:
-
-
+O microprocessador é só o processador, ele precisa de memória, entradas e saídas externas para funcionar. Já o microcontrolador é mais completo, ele tem o processador, a memória e as entradas/saidas dentro de um mesmo chip. O Arduino que usamos é um microcontrolador, porque já vem preparado para ligar em sensores e atuadores direto.
 
 
 
@@ -47,7 +45,8 @@ No nosso hardware, que usamos em nossas aulas, existem portas com saídas/entrad
 * para lembrar destes tipos de variáveis, lembrem-se dos conceitos de números inteiros e números reais. 
 
 RESPOSTA:
-
+As portas digitais trabalham só com dois estados: ligado/desligado (0 ou 1). Já as portas analógicas conseguem medir valores que variam dentro de uma faixa, como de 0 a 5 volts. É como comparar números inteiros (digital) com números reais (analógico).
+Um botão por exemplo é digital (ou está apertado ou não), já um sensor de temperatura é analógico, porque a leitura varia de acordo com a temperatura.
 
 
 
@@ -57,7 +56,10 @@ RESPOSTA:
 O que são sensores e atuadores? Dê alguns exemplos (2 para cada) e cite em quais tipos de portas estes exemplos devem ser utilizados quando usamos o Arduino como plataforma de projeto.
 
 RESPOSTA:
+Sensores: pegam informações do ambiente. Ex: sensor de temperatura (analógico), sensor de luminosidade (analógico).
 
+Atuadores: fazem uma ação no mundo real. Ex: LED (digital), motor (digital).
+No Arduino, sensores que variam valores usamos nas portas analógicas, e atuadores ou sensores de “ligado/desligado” usamos nas digitais.
 
 
 
@@ -67,7 +69,7 @@ RESPOSTA:
 (0,5)
 Qual a finalidade do resistor que conectamos entre a porta/pino 'terra' do Arduino e o terminal 'negativo' do LED? 
 RESPOSTA:
-
+O resistor serve para limitar a corrente que passa pelo LED. Sem ele, a corrente seria muito alta e o LED poderia queimar.
 
 
 
@@ -87,7 +89,7 @@ Usando a equação V=R*I e os dados a seguir, calcule e responda:
     ### 4a -> Calcule a resistência para que a corrente não passe desta indicada (20mA)!
     
     RESPOSTA:
-
+    A resistência certa para não passar de 20 mA é 250
 
 
 
@@ -96,7 +98,7 @@ Usando a equação V=R*I e os dados a seguir, calcule e responda:
     ### 4b -> O que acontece se eu usar um resistos de 10 Ôhms?
     
     RESPOSTA:
-
+    A corrente vai ficar muito alta (cerca de 500 mA), o LED vai queimar e pode até danificar o Arduino.
 
 
 
